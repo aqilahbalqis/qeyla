@@ -361,6 +361,31 @@ section > p:not(.subtitle) {
   color: var(--pink-soft);
 }
 
+/* SUKSIS FEATURE IMAGE */
+
+.suksis-image {
+  max-width: 650px;
+  width: 100%;
+  margin: 20px auto 30px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.4);
+  transition: 0.35s ease;
+}
+
+.suksis-image:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px var(--glow);
+}
+
+.suksis-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
 /* SKILLS */
 
 .skills {
@@ -696,6 +721,13 @@ footer {
     </ul>
 
     <h4 data-en="Kor Sukarelawan Polis Siswa/Siswi (Kor SUKSIS)" data-bm="Kor Sukarelawan Polis Siswa/Siswi (Kor SUKSIS)">Kor Sukarelawan Polis Siswa/Siswi (Kor SUKSIS)</h4>
+    
+<div class="suksis-image">
+  <a href="suksis.jpg.jpeg" target="_blank">
+    <img src="suksis.jpg.jpeg"
+         alt="Kor SUKSIS Activities">
+  </a>
+</div>
 
     <ul>
       <li>
